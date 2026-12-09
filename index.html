@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Jewel Coloring — Core Flow Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="level-nav">
+        <button id="btn-prev" class="ctrl-btn square" type="button" title="Previous level">◀</button>
+        <span id="level-label" class="level-label">Level 1</span>
+        <button id="btn-next" class="ctrl-btn square" type="button" title="Next level">▶</button>
+      </div>
+
+      <div class="top-right-compact">
+        <button id="btn-undo" class="ctrl-btn square" type="button" title="Undo (Z)">↩</button>
+        <button id="btn-menu-toggle" class="ctrl-btn square" type="button" aria-expanded="false" aria-controls="tools-drawer" title="Show/hide controls">⚙</button>
+      </div>
+
+      <!-- Collapsible floating tools drawer (does not shrink or shift the canvas) -->
+      <div id="tools-drawer" class="tools-drawer hidden" role="region" aria-label="Game controls">
+        <div class="drawer-row">
+          <span class="drawer-label">Zoom</span>
+          <div class="zoom-group" aria-label="Zoom controls">
+            <button id="btn-zoom-out" class="ctrl-btn square" type="button" title="Zoom out (-)">−</button>
+            <button id="btn-zoom-reset" class="ctrl-btn zoom-pct" type="button" title="Reset zoom (0)">100%</button>
+            <button id="btn-zoom-in" class="ctrl-btn square" type="button" title="Zoom in (+)">+</button>
+          </div>
+        </div>
+        <div class="drawer-row actions-row">
+          <button id="btn-hint-toggle" class="ctrl-btn" type="button" title="Toggle hover empty-space highlight & jewel count (H)">Hint: OFF</button>
+          <button id="btn-restart" class="ctrl-btn" type="button" title="Restart (R)">Reset</button>
+          <button id="btn-mute" class="ctrl-btn square" type="button" title="Toggle Sound">🔊</button>
+        </div>
+        <div class="drawer-row actions-row">
+          <button id="btn-random-level" class="ctrl-btn" type="button" title="Generate a brand-new dynamic pixel-art level">🎲 Random</button>
+          <button id="btn-import-image" class="ctrl-btn" type="button" title="Turn any photo or image into a playable level">📷 Import</button>
+          <input id="input-import-image" type="file" accept="image/*" hidden />
+        </div>
+      </div>
+    </header>
+
+    <div class="progress-bar-row">
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+      <span id="progress-text" class="progress-text">0 / 0 (0%)</span>
+    </div>
+
+    <main class="stage-wrap">
+      <canvas id="game-canvas" aria-label="Jewel Coloring Pixel Art Board"></canvas>
+
+      <div id="result-overlay" class="result-overlay hidden" role="dialog" aria-modal="true">
+        <div class="result-card">
+          <h2 id="overlay-title">Level Complete!</h2>
+          <p id="overlay-sub"></p>
+          <div class="overlay-actions">
+            <button id="btn-overlay-primary" class="primary-btn" type="button">Next Level →</button>
+            <button id="btn-overlay-secondary" class="ctrl-btn" type="button">Replay</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <p id="status-msg" class="status-msg">
+      Tap a cluster to select, then tap a matching space or Tray.
+    </p>
+  </div>
+
+  <script defer src="js/gems.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/levels.js"></script>
+  <script defer src="js/generator.js"></script>
+  <script defer src="js/game.js"></script>
+</body>
+</html>
