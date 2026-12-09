@@ -1,0 +1,22 @@
+{
+  "name": "Jewel Coloring",
+  "short_name": "Jewel Coloring",
+  "description": "Lightweight, cool-running pixel-art diamond-painting jewel sorting game.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1ff",
+  "theme_color": "#eef1ff",
+  "icons": [
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

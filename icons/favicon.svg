@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#eef1ff"/>
+  <rect x="12" y="12" width="104" height="104" rx="20" fill="#b7b5de"/>
+  <!-- Yellow tile + gem -->
+  <rect x="18" y="18" width="44" height="44" rx="8" fill="#ffe759"/>
+  <polygon points="32,23 48,23 57,32 57,48 48,57 32,57 23,48 23,32" fill="#ffd91a" stroke="#0f172a" stroke-opacity="0.4" stroke-width="1.8"/>
+  <polygon points="35,29 45,29 51,35 51,45 45,51 35,51 29,45 29,35" fill="#fff38a" fill-opacity="0.45"/>
+  <!-- Pink tile + gem -->
+  <rect x="66" y="18" width="44" height="44" rx="8" fill="#f9a8c4"/>
+  <polygon points="80,23 96,23 105,32 105,48 96,57 80,57 71,48 71,32" fill="#f68eb4" stroke="#0f172a" stroke-opacity="0.4" stroke-width="1.8"/>
+  <polygon points="83,29 93,29 99,35 99,45 93,51 83,51 77,45 77,35" fill="#ffd6e6" fill-opacity="0.45"/>
+  <!-- Blue tile + gem -->
+  <rect x="18" y="66" width="44" height="44" rx="8" fill="#66b2ff"/>
+  <polygon points="32,71 48,71 57,80 57,96 48,105 32,105 23,96 23,80" fill="#388eff" stroke="#0f172a" stroke-opacity="0.4" stroke-width="1.8"/>
+  <polygon points="35,77 45,77 51,83 51,93 45,99 35,99 29,93 29,83" fill="#a8d3ff" fill-opacity="0.45"/>
+  <!-- Red tile + gem -->
+  <rect x="66" y="66" width="44" height="44" rx="8" fill="#ff5c5c"/>
+  <polygon points="80,71 96,71 105,80 105,96 96,105 80,105 71,96 71,80" fill="#ef3232" stroke="#0f172a" stroke-opacity="0.4" stroke-width="1.8"/>
+  <polygon points="83,77 93,77 99,83 99,93 93,99 83,99 77,93 77,83" fill="#ff9696" fill-opacity="0.45"/>
+</svg>
